@@ -27,9 +27,9 @@ Downloads folder. The game itself never posts it anywhere; what happens to the p
 
 ## Ads
 
-The game is free, and Google AdMob shows its ads: small banners on the pause menu and the front page, and, for grown-
-ups, videos they choose to watch for an extra in the game. Google's ads software in the game collects and shares the
-following to show ads, measure them and prevent fraud, as Google describes in its
+The game is free, and Google AdMob shows its ads: small banners on the pause menu and the front page, and, for
+grown-ups, videos they choose to watch for an extra in the game. Google's ads software in the game collects and shares
+the following to show ads, measure them and prevent fraud, as Google describes in its
 [data disclosure for the Google Mobile Ads SDK](https://developers.google.com/admob/android/privacy/play-data-disclosure):
 
 - the phone's IP address, which may be used to estimate its general location;
