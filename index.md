@@ -5,11 +5,11 @@ title: "Privacy policy: Bob the Friendly Kaiju"
 
 # Privacy policy: Bob the Friendly Kaiju
 
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
 Bob the Friendly Kaiju is a game for Android phones. This page says what the game keeps, what it sends, and why. In
-short: the game has no accounts and no servers of its own, it keeps your progress on your phone, and Google shows its
-ads.
+short: the game has no accounts and no servers of its own, it keeps your progress on your phone, where Android may back
+it up for you, and Google shows its ads.
 
 ## What the game keeps on your phone
 
@@ -20,7 +20,14 @@ ads.
   you can choose "I'd rather not say". The year is used once, to decide which ads may be shown, and is never kept,
   sent or written down. The game keeps only that the question was answered and whether ads must be safe for children.
 
-All of this stays on your phone, and the developer never receives it.
+The developer never receives any of this. It stays on your phone, except that Android may back up your progress.
+
+**Android's backup:** if backup is turned on in your phone's settings, Android copies your progress, as listed above, to
+your own Google account, so that a new phone can go on where this one left off. Android can also copy it straight to a
+new phone while you set it up. Google keeps that copy for you, under
+[Google's privacy policy](https://policies.google.com/privacy), and the developer can't see it. Your settings and the
+answer about ads are never copied, so a new phone asks again. Google's help page says
+[how to turn backup off or delete your backups](https://support.google.com/android/answer/2819582).
 
 **Sharing a front page:** when you tap the camera on a front page, the game saves a picture of it in your phone's
 Downloads folder. The game itself never posts it anywhere; what happens to the picture after that is up to you.
@@ -53,8 +60,9 @@ and [Google's privacy policy](https://policies.google.com/privacy).
 ## Keeping and deleting your data
 
 What the game keeps stays on your phone until you uninstall the game or clear its data in your phone's settings;
-either one deletes all of it. The developer keeps no data about you, so there is nothing to ask the developer to
-delete. What Google's ads software collects is kept by Google, as Google's privacy policy (linked above) describes.
+either one deletes all of it from the phone. A copy that Android backed up is in your own Google account, where you can
+delete it (see Android's backup above). The developer keeps no data about you, so there is nothing to ask the developer
+to delete. What Google's ads software collects is kept by Google, as Google's privacy policy (linked above) describes.
 
 ## What the game doesn't do
 
