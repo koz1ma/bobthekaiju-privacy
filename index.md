@@ -14,7 +14,7 @@ it up for you, and Google shows its ads.
 ## What the game keeps on your phone
 
 - **Your progress:** the stages you have played, your stars and best runs, thank-you gifts, Bob's looks, medals, the
-  lost pets you found, the daily challenge's best bills and the scrapbook's front pages.
+  lost pets you found, the daily challenge's best bills and stamps, and the scrapbook's front pages.
 - **Your settings,** such as sound, vibration, relaxed mode and the other help options.
 - **Whether ads must be safe for children.** The first time the game starts, it asks for the year you were born, or
   you can choose "I'd rather not say". The year is used once, to decide which ads may be shown, and is never kept,
